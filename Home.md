@@ -1,1 +1,1 @@
-Welcome to the SteamWorks2017 wiki!
+Welcome to the SteamWorks2017 wiki! This is a record of all bugs/errors we have encountered and solved.
